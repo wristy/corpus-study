@@ -4,6 +4,5 @@ __pycache__/
 .DS_Store
 data/representation/*.npz
 
-# paper draft (kept out of the code repo)
+# LaTeX source is kept out of the repo; the paper PDF lives in paper/
 main.tex
-Corpus_Paper.pdf
