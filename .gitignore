@@ -6,6 +6,3 @@ data/representation/*.npz
 
 # LaTeX source is kept out of the repo; the paper PDF lives in paper/
 main.tex
-
-# Keep the corrected number-line cache used by 05b_number_line_mds_v2
-!data/representation/number_hidden_states_1_100_pythia-12b-deduped.npz

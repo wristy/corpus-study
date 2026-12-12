@@ -43,13 +43,11 @@ corpus-study/
 │   ├── 04_arithmetic_main.ipynb
 │   ├── 04c_sec_twodigit_model_sweep.ipynb
 │   ├── 05_number_representation.ipynb
-│   ├── 05b_number_line_mds_v2.ipynb                  corrected classical-MDS number line (Fig 5)
 │   └── 99_archive/
 │       ├── metrics.ipynb                             draws Fig 1 and Fig 8
 │       └── number.ipynb                              draws Fig 3
 └── results/
     ├── figures/
-    │   └── v2/                                       outputs from 05b_number_line_mds_v2
     └── tables/
 ```
 
@@ -64,8 +62,8 @@ corpus-study/
 | Fig 2 — arithmetic problems by result *c* (Sec 3.2) | `03_metrics_powerlaw` | `figures/fig2_arith_freq_pooled.png` |
 | Fig 3 — number production task (Sec 3.3) | `02_number_distribution` (generation), `99_archive/number` (figure) | `figures/number_multi_combined.png`; fit without 1 and 100: `figures/number_multi_combined_excl_1_100.png` |
 | Fig 4 — 4-shot surprisal, operands 1–100 (Sec 3.4) | `04c_sec_twodigit_model_sweep` | `figures/figD_pythia12b.png`; accuracies and correlations: `tables/part7_stats_table.docx` (from Part 7 of `04_arithmetic_main`) |
-| Fig 5a — power-function fit of the MDS number line by layer (Sec 3.5) | `05b_number_line_mds_v2` (paper text); `05_number_representation` (older checked-in plot) | `figures/v2/r2_power_by_layer.png`, `tables/number_mds_layer_stats_pythia-12b-deduped_corrected_v2.csv`; older: `figures/part5nb_number_mds_layer_profile.png` |
-| Fig 5b — layer-pooled number line (Sec 3.5) | `05b_number_line_mds_v2` (paper text); `05_number_representation` (Part 8, older) | `figures/v2/number_line.png`, `figures/v2/power_fit.png` (pooled R² = 0.892); older: `figures/part5nb_number_line_pooled_figure5.png` |
+| Fig 5a — power-function fit of the MDS number line by layer (Sec 3.5) | `05_number_representation` | `figures/part5nb_number_mds_layer_profile.png`, `tables/number_mds_layer_stats_pythia-12b-deduped.csv` |
+| Fig 5b — layer-pooled number line (Sec 3.5) | `05_number_representation` (Part 8) | `figures/part5nb_number_line_pooled_figure5.png`, `tables/number_mds_summary_pythia-12b-deduped.json` |
 | Fig 6 — cosine similarity vs. problem size, layer 3 (Sec 3.6) | `05_number_representation` (Part 9) | `figures/part5nb_arith_problem_size_scatter.png` |
 | Fig 7 — arithmetic problems by operation (App. B) | `03_metrics_powerlaw` | `figures/fig3_arith_freq_by_op.png` |
 | Fig 8 — frequency by digit count (App. C) | `99_archive/metrics` | `figures/1a_freq_vs_digits_ab.png`, `figures/fit_1a_digits(a)+digits(b).png`, `figures/1b_freq_vs_digits_c.png`, `figures/fit_1b_digits(c).png` |
@@ -92,9 +90,7 @@ Run the notebooks in numeric order from the `notebooks/` folder.
    it on re-run.
 
 Hidden-state caches (`data/representation/*.npz`) are not checked in; `05` regenerates them with
-the `extract_*` scripts. The corrected number-line notebook `05b_number_line_mds_v2` ships with a
-cached `data/representation/number_hidden_states_1_100_pythia-12b-deduped.npz` so Fig 5 can be
-reproduced without a GPU.
+the `extract_*` scripts.
 
 ---
 
