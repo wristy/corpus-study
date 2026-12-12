@@ -63,7 +63,7 @@ corpus-study/
 | Fig 3 — number production task (Sec 3.3) | `02_number_distribution` (generation), `99_archive/number` (figure) | `figures/number_multi_combined.png`; fit without 1 and 100: `figures/number_multi_combined_excl_1_100.png` |
 | Fig 4 — 4-shot surprisal, operands 1–100 (Sec 3.4) | `04c_sec_twodigit_model_sweep` | `figures/figD_pythia12b.png`; accuracies and correlations: `tables/part7_stats_table.docx` (from Part 7 of `04_arithmetic_main`) |
 | Fig 5a — power-function fit of the MDS number line by layer (Sec 3.5) | `05_number_representation` | `figures/part5nb_number_mds_layer_profile.png`, `tables/number_mds_layer_stats_pythia-12b-deduped.csv` |
-| Fig 5b — layer-pooled number line (Sec 3.5) | `05_number_representation` (Part 8) | `figures/part5nb_number_line_pooled_figure5.png`, `tables/number_mds_summary_pythia-12b-deduped.json` |
+| Fig 5b — layer-pooled number line (Sec 3.5) | `05_number_representation` | `figures/part5nb_number_line_pooled_figure5.png`, `figures/part5nb_number_mds_power_fit.png`, `tables/number_mds_summary_pythia-12b-deduped.json` |
 | Fig 6 — cosine similarity vs. problem size, layer 3 (Sec 3.6) | `05_number_representation` (Part 9) | `figures/part5nb_arith_problem_size_scatter.png` |
 | Fig 7 — arithmetic problems by operation (App. B) | `03_metrics_powerlaw` | `figures/fig3_arith_freq_by_op.png` |
 | Fig 8 — frequency by digit count (App. C) | `99_archive/metrics` | `figures/1a_freq_vs_digits_ab.png`, `figures/fit_1a_digits(a)+digits(b).png`, `figures/1b_freq_vs_digits_c.png`, `figures/fit_1b_digits(c).png` |
